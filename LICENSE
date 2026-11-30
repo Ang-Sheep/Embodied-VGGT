@@ -1,0 +1,17 @@
+Embodied-VGGT
+
+Original Embodied-VGGT contributions are licensed under the Project Registration
+License (PRL) v1.0, with Copyright (c) 2026 Embodied-VGGT Authors.
+See docs/licenses/Embodied-VGGT-PRL.txt for the full terms and project
+registration form. The project PRL applies only to contributions for which
+the authors hold the relevant rights.
+
+Third-party components retain their original copyright and license terms,
+including the Scal3R PRL, VGGT license, SALAD GPL, and applicable Apache
+and MIT notices. See docs/ATTRIBUTION.md for source-to-license mapping and
+docs/licenses/ for the retained terms. Upstream source headers referring to a
+root license are mapped to their corresponding upstream license documents,
+not to the Embodied-VGGT PRL.
+
+Model checkpoints are obtained from upstream publishers and remain subject
+to their respective terms.

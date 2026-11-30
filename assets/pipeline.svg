@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="510" viewBox="0 0 1280 510" role="img" aria-labelledby="title description">
+  <title id="title">Embodied-VGGT reconstruction pipeline</title>
+  <desc id="description">Ordered RGB frames are processed as overlapping chunks by the neural frontend and MAGC refinement, then registered with ground-aware superpoints and cross-loop optimization to produce camera poses and chunk geometry. This is a schematic of the inference workflow.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="none" stroke="#8795a8" stroke-width="1.2"/></marker>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.7px; }
+      .heading { font-size: 21px; font-weight: 650; fill: #1b2b42; }
+      .body { font-size: 15px; fill: #56677d; }
+      .small { font-size: 13px; fill: #65768b; }
+      .wire { fill: none; stroke: #8795a8; stroke-width: 1.5; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1280" height="510" rx="20" fill="#f7f9fc"/>
+  <text x="40" y="39" class="eyebrow" fill="#6c7b90">FROM ORDERED IMAGES TO GLOBAL GEOMETRY</text>
+  <text x="1240" y="39" text-anchor="end" class="small">Embodied-VGGT · Inference workflow</text>
+
+  <rect x="32" y="66" width="232" height="285" rx="12" fill="#fff" stroke="#dce3ed"/>
+  <text x="52" y="96" class="eyebrow" fill="#71829b">INPUT</text>
+  <text x="52" y="128" class="heading" style="font-size:18px">Ordered RGB frames</text>
+  <g fill="#edf2f8" stroke="#889ab0" stroke-width="1.4">
+    <rect x="83" y="160" width="110" height="70" rx="4"/>
+    <rect x="73" y="171" width="110" height="70" rx="4" fill="#f5f8fc"/>
+    <rect x="63" y="182" width="110" height="70" rx="4" fill="#fff"/>
+    <path d="M74 241V219L90 207L108 221L128 203L162 226V241Z" fill="#e3eaf3"/>
+    <circle cx="146" cy="198" r="5" fill="#b9c7d8" stroke="none"/>
+  </g>
+  <text x="52" y="287" class="body" style="font-size:14px">One camera · One sequence</text>
+  <text x="52" y="314" class="small">Adjacent chunks share frames</text>
+  <path d="M269 208H290" class="wire"/>
+
+  <rect x="300" y="66" width="290" height="285" rx="12" fill="#fff" stroke="#ccdceb"/>
+  <rect x="300" y="66" width="290" height="5" rx="2" fill="#507da6"/>
+  <text x="320" y="96" class="eyebrow" fill="#507da6">01 / CHUNK RECONSTRUCTION</text>
+  <text x="320" y="128" class="heading">MAGC</text>
+  <rect x="320" y="154" width="250" height="52" rx="7" fill="#f0f5fb"/>
+  <text x="445" y="176" text-anchor="middle" class="body" fill="#304e70">Neural prediction</text>
+  <text x="445" y="194" text-anchor="middle" class="small">Cameras · Depth · Confidence</text>
+  <path d="M445 211V229" class="wire"/>
+  <rect x="320" y="238" width="250" height="50" rx="7" fill="#f0f5fb"/>
+  <text x="445" y="259" text-anchor="middle" class="body">Geometry-guided refinement</text>
+  <text x="445" y="278" text-anchor="middle" class="small">λ-weighted runtime update</text>
+  <text x="320" y="322" class="small">Chunk-local poses and point maps</text>
+  <path d="M595 208H616" class="wire"/>
+
+  <rect x="626" y="66" width="290" height="285" rx="12" fill="#fff" stroke="#d0e2dd"/>
+  <rect x="626" y="66" width="290" height="5" rx="2" fill="#4c897e"/>
+  <text x="646" y="96" class="eyebrow" fill="#4c897e">02 / ALIGNMENT (SA)</text>
+  <text x="646" y="128" class="heading" style="font-size:19px">Superpoint Alignment</text>
+  <rect x="646" y="154" width="250" height="52" rx="7" fill="#eff6f3"/>
+  <text x="771" y="176" text-anchor="middle" class="body">Height and overlap geometry</text>
+  <text x="771" y="194" text-anchor="middle" class="small">Ground support · Relative scale</text>
+  <path d="M771 211V229" class="wire"/>
+  <rect x="646" y="238" width="250" height="50" rx="7" fill="#eff6f3"/>
+  <text x="771" y="259" text-anchor="middle" class="body">Geometric superpoints</text>
+  <text x="771" y="278" text-anchor="middle" class="small">Overlap correspondences</text>
+  <text x="646" y="322" class="small">Adjacent chunk transforms</text>
+  <path d="M921 208H942" class="wire"/>
+
+  <rect x="952" y="66" width="296" height="285" rx="12" fill="#fff" stroke="#e2d9ed"/>
+  <rect x="952" y="66" width="296" height="5" rx="2" fill="#8a729f"/>
+  <text x="972" y="96" class="eyebrow" fill="#8a729f">03 / GLOBAL ASSEMBLY</text>
+  <text x="972" y="128" class="heading">Cross-Loop (CL)</text>
+  <rect x="972" y="154" width="256" height="52" rx="7" fill="#f5f1f8"/>
+  <text x="1100" y="176" text-anchor="middle" class="body">Loop graph optimization</text>
+  <text x="1100" y="194" text-anchor="middle" class="small">Grouped Sim(3) constraints</text>
+  <path d="M1100 211V229" class="wire"/>
+  <rect x="972" y="238" width="256" height="50" rx="7" fill="#f5f1f8"/>
+  <text x="1100" y="259" text-anchor="middle" class="body">Frame ownership and poses</text>
+  <text x="1100" y="278" text-anchor="middle" class="small">One output pose per input frame</text>
+  <text x="972" y="322" class="small">Global camera trajectory and transforms</text>
+
+  <rect x="32" y="373" width="1216" height="103" rx="12" fill="#fff" stroke="#dce3ed"/>
+  <text x="52" y="402" class="eyebrow" fill="#71829b">DATASET ENTRYPOINTS</text>
+  <text x="52" y="437" class="heading">KITTI</text>
+  <text x="178" y="437" class="heading">VKITTI1</text>
+  <text x="336" y="437" class="heading">VKITTI2</text>
+  <text x="494" y="437" class="heading">nuScenes</text>
+  <text x="674" y="437" class="heading">Waymo</text>
+  <path d="M818 397V452" stroke="#e2e8f0"/>
+  <text x="845" y="418" class="body">Camera poses · Decoded geometry</text>
+  <text x="845" y="441" class="small">Independent sequences · Shared inference code</text>
+</svg>

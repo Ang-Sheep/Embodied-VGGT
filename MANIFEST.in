@@ -1,0 +1,12 @@
+global-exclude *
+include .gitignore README.md LICENSE CITATION.cff pyproject.toml MANIFEST.in
+include environment.yml SHA256SUMS.txt
+recursive-include embodied_vggt *.py
+recursive-include scal3r *.py
+include configs/embodied.yaml
+include configs/checkpoint_expected_sha256.json
+recursive-include docs *.md *.txt
+include scripts/install.sh scripts/download_weights.sh scripts/convert_prediction.py
+include scripts/run_kitti.sh scripts/run_vkitti1.sh scripts/run_vkitti2.sh
+include scripts/run_nuscenes.sh scripts/run_waymo.sh
+include assets/pipeline.svg
