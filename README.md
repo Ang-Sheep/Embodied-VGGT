@@ -1,5 +1,6 @@
 <h1 align="center">Embodied-VGGT</h1>
 <p align="center"><strong>Preserving Reliable Local Geometry for Long-Sequence Reconstruction</strong></p>
+<p align="center">Yiheng Han, Ziang Chen, Zhuyong Fu, Yiqing Yin, Nan Ma<sup>*</sup></p>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.33964">
