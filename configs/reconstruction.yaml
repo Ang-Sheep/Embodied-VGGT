@@ -1,0 +1,6 @@
+chunk_size: 60
+overlap_size: 30
+loop_size: 20
+precision: fp32
+alignment_workers: 4
+export: []

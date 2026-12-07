@@ -1,0 +1,10 @@
+global-exclude *
+include .gitignore README.md LICENSE CITATION.cff pyproject.toml MANIFEST.in
+include environment.yml requirements-eval.txt SHA256SUMS.txt
+recursive-include evaluation *.py *.txt *.md
+recursive-include embodied_vggt *.py
+recursive-include chunk_reconstruction *.py
+include configs/embodied.yaml configs/reconstruction.yaml
+include configs/checkpoint_expected_sha256.json
+recursive-include docs *.md *.txt
+include scripts/install.sh scripts/download_weights.sh

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodied-vggt"
+dynamic = ["version"]
+description = "Embodied-VGGT camera trajectory and dense 3D reconstruction from ordered RGB images"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {file = "LICENSE"}
+dependencies = [
+  "torch==2.13.0", "torchvision==0.28.0", "numpy==2.2.6", "scipy==1.15.3",
+  "pypose==0.9.5", "einops==0.8.2", "huggingface_hub==1.27.0",
+  "numba==0.67.0", "opencv-python==5.0.0.93", "open3d==0.19.0",
+  "Pillow==12.3.0", "PyYAML==6.0.3", "rich==15.0.0",
+  "tqdm==4.70.0", "matplotlib==3.10.9", "threadpoolctl==3.6.0",
+]
+
+[project.scripts]
+embodied-vggt = "embodied_vggt.run:main"
+embodied-eval = "evaluation.cli:main"
+embodied-export = "embodied_vggt.exports:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "docs/ATTRIBUTION.md", "docs/licenses/*.txt"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["embodied_vggt*", "chunk_reconstruction*", "evaluation"]
+
+[tool.setuptools.data-files]
+"share/embodied-vggt/configs" = [
+  "configs/reconstruction.yaml", "configs/embodied.yaml", "configs/checkpoint_expected_sha256.json",
+]
+
+[tool.setuptools_scm]
+version_file = "embodied_vggt/_version.py"
+fallback_version = "0+unknown"

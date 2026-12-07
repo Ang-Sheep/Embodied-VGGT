@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use Embodied-VGGT, please cite the paper in preferred-citation."
+title: "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction"
+authors:
+  - given-names: Ziang
+    family-names: Chen
+type: software
+repository-code: "https://github.com/Ang-Sheep/Embodied-VGGT"
+url: "https://github.com/Ang-Sheep/Embodied-VGGT"
+preferred-citation:
+  type: article
+  title: "Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction"
+  authors:
+    - given-names: Yiheng
+      family-names: Han
+    - given-names: Ziang
+      family-names: Chen
+    - given-names: Zhuyong
+      family-names: Fu
+    - given-names: Yiqing
+      family-names: Yin
+    - given-names: Nan
+      family-names: Ma
+  journal: "arXiv preprint arXiv:2611.33964"
+  year: 2026
+  url: "https://arxiv.org/abs/2611.33964"
