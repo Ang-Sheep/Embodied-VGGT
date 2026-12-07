@@ -1,12 +1,28 @@
 <h1 align="center">Embodied-VGGT</h1>
 <p align="center"><strong>Preserving Reliable Local Geometry for Long-Sequence Reconstruction</strong></p>
-<p align="center">Yiheng Han, Ziang Chen, Zhuyong Fu, Yiqing Yin, Nan Ma<sup>*</sup></p>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2611.33964">
     <img src="https://img.shields.io/badge/arXiv-Paper-b31b1b?style=flat&amp;logo=arxiv&amp;logoColor=b31b1b" alt="arXiv Paper" height="22">
   </a>
 </p>
+
+<p align="center">
+  <a href="assets/kitti-02.mp4">
+    <img src="assets/kitti-02.gif" width="100%" alt="A continuous elevated view of a camera travelling along a reconstructed residential street in KITTI Odometry sequence 02">
+  </a>
+  <br>
+  <strong><em>Embodied-VGGT reconstructs an outdoor driving scene from KITTI Odometry sequence 02.</em></strong>
+</p>
+
+## 📚 Table of Contents
+
+- 💻 [Installation](#installation)
+- 🚀 [Usage](#usage)
+- 📁 [Outputs](#outputs)
+- 📊 [Evaluation](#evaluation)
+- 🤝 [Acknowledgements](#acknowledgements)
+- 📄 [Citation](#citation)
 
 ## Installation
 

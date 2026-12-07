@@ -8,3 +8,4 @@ include configs/embodied.yaml configs/reconstruction.yaml
 include configs/checkpoint_expected_sha256.json
 recursive-include docs *.md *.txt
 include scripts/install.sh scripts/download_weights.sh
+include assets/kitti-02.gif assets/kitti-02.mp4
