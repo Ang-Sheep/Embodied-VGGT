@@ -62,7 +62,7 @@ Embodied-VGGT/
       │   └── licenses/
       ├── data/
       │   └── checkpoints/                    # Downloaded model weights
-      ├── .venv/                              # Created by the installer for evo
+      ├── .venv/                              # Environment for evo
       ├── README.md
       ├── LICENSE
       ├── CITATION.cff
@@ -71,7 +71,7 @@ Embodied-VGGT/
       ├── requirements-eval.txt
       ├── MANIFEST.in
       ├── SHA256SUMS.txt
-      ├── .gitattributes                      # Git LFS configuration for GIF demos
+      ├── .gitattributes
       └── .gitignore
 ```
 
