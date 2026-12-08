@@ -1,1 +1,2 @@
 assets/kitti-02.gif filter=lfs diff=lfs merge=lfs -text
+assets/scannetpp-4c5c60fa76.gif filter=lfs diff=lfs merge=lfs -text

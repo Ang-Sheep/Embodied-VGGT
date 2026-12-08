@@ -16,6 +16,14 @@
   <strong><em>Embodied-VGGT reconstructs an outdoor driving scene from KITTI Odometry sequence 02.</em></strong>
 </p>
 
+<p align="center">
+  <a href="assets/scannetpp-4c5c60fa76.gif">
+    <img src="assets/scannetpp-4c5c60fa76.gif" width="100%" alt="A rotating view of a reconstructed indoor laboratory in ScanNet++ scene 4c5c60fa76">
+  </a>
+  <br>
+  <strong><em>Embodied-VGGT reconstructs an indoor scene from ScanNet++ sequence 4c5c60fa76.</em></strong>
+</p>
+
 ## 📚 Table of Contents
 
 - 💻 [Installation](#installation)
@@ -151,6 +159,14 @@ outputs/
 `ate.zip` → `stats.json` → `rmse` gives the ATE in meters.
 
 For more details on trajectory evaluation, see [Evaluation Details](evaluation/README.md).
+
+<p align="center">
+  <a href="assets/kitti-00-02-08-trajectories.pdf">
+    <img src="assets/kitti-00-02-08-trajectories.png" width="100%" alt="Ground-truth, Scal3R, and Embodied-VGGT camera trajectories for KITTI Odometry sequences 00, 02, and 08">
+  </a>
+  <br>
+  <strong><em>Camera trajectory comparison: Embodied-VGGT vs Scal3R on KITTI Odometry sequences 00, 02, and 08.</em></strong>
+</p>
 
 ## Acknowledgements
 
