@@ -1,5 +1,5 @@
 global-exclude *
-include .gitignore README.md LICENSE CITATION.cff pyproject.toml MANIFEST.in
+include .gitattributes .gitignore README.md LICENSE CITATION.cff pyproject.toml MANIFEST.in
 include environment.yml requirements-eval.txt SHA256SUMS.txt
 recursive-include evaluation *.py *.txt *.md
 recursive-include embodied_vggt *.py
@@ -9,3 +9,5 @@ include configs/checkpoint_expected_sha256.json
 recursive-include docs *.md *.txt
 include scripts/install.sh scripts/download_weights.sh
 include assets/kitti-02.gif assets/kitti-02.mp4
+include assets/scannetpp-4c5c60fa76.gif
+include assets/kitti-00-02-08-trajectories.png assets/kitti-00-02-08-trajectories.pdf
