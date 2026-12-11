@@ -49,8 +49,8 @@ Embodied-VGGT/
       │   ├── install.sh
       │   └── download_weights.sh
       ├── assets/                             # Demo media and trajectory figures
-      │   ├── kitti-02.gif                    # Animated preview in the README
-      │   ├── kitti-02.mp4                    # 60-second reconstruction video
+      │   ├── kitti-02.gif
+      │   ├── kitti-02.mp4
       │   ├── kitti-00-02-08-trajectories.png
       │   └── kitti-00-02-08-trajectories.pdf
       ├── docs/
