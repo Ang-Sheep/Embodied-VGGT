@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <a href="assets/kitti-02.mp4">
-    <img src="assets/kitti-02.gif" width="100%" alt="A continuous elevated view of a camera travelling along a reconstructed residential street in KITTI Odometry sequence 02">
+  <a href="assets/kitti-02.mp4" title="Play the 60-second KITTI 02 reconstruction video">
+    <img src="assets/kitti-02.gif" width="100%" alt="A light green camera frustum follows the road through the reconstructed KITTI Odometry 02 scene.">
   </a>
   <br>
   <strong><em>Embodied-VGGT reconstructs an outdoor driving scene from KITTI Odometry sequence 02.</em></strong>
