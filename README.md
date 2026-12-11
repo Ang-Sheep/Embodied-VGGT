@@ -16,14 +16,6 @@
   <strong><em>Embodied-VGGT reconstructs an outdoor driving scene from KITTI Odometry sequence 02.</em></strong>
 </p>
 
-<p align="center">
-  <a href="assets/scannetpp-4c5c60fa76.gif">
-    <img src="assets/scannetpp-4c5c60fa76.gif" width="100%" alt="A rotating view of a reconstructed indoor laboratory in ScanNet++ scene 4c5c60fa76">
-  </a>
-  <br>
-  <strong><em>Embodied-VGGT reconstructs an indoor scene from ScanNet++ sequence 4c5c60fa76.</em></strong>
-</p>
-
 ## 📚 Table of Contents
 
 - 💻 [Installation](#installation)

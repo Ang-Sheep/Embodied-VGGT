@@ -51,7 +51,6 @@ Embodied-VGGT/
       ├── assets/                             # Demo media and trajectory figures
       │   ├── kitti-02.gif
       │   ├── kitti-02.mp4
-      │   ├── scannetpp-4c5c60fa76.gif
       │   ├── kitti-00-02-08-trajectories.png
       │   └── kitti-00-02-08-trajectories.pdf
       ├── docs/
